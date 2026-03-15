@@ -1,0 +1,38 @@
+.preview-stars {
+  display: flex;
+  gap: 4px;
+}
+
+.preview-star {
+  font-size: 26px;
+  cursor: pointer;
+  transition: transform 0.1s;
+  line-height: 1;
+}
+.preview-star:hover { transform: scale(1.2); }
+
+.preview-nps {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.preview-nps-btn {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s;
+  font-family: inherit;
+}
+
+.preview-nps-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #9ca3af;
+  margin-top: 4px;
+}
